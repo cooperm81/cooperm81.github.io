@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "4JHWQ2T78V.com.cooper.Grubber",
+        "paths": [
+          "/grubber/join",
+          "/grubber/join/*"
+        ]
+      }
+    ]
+  }
+}
